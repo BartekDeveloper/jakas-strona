@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupa 2 - flexy test</title>
+
+    <style>
+        div {
+            outline: 2px black solid;
+        }
+
+        .whole {
+            display: flex;
+            width: 800px;
+        }
+
+        .upper {
+            width: 400px;
+            height: 200px;
+        }
+
+        .middle {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .middle > * {
+            width: 200px;
+            height: 200px;
+        }
+
+        .lower {
+            width: 400px;
+            height: 200px;
+        }
+
+        .middle-lower {
+            height: 400px;
+            width: 400px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Grupa 2.</h1>
+
+    <div class="whole">
+        <div class="col">
+            <div class="upper"></div>
+            <div class="middle">
+                <div></div>
+                <div></div>
+            </div>
+            <div class="lower"></div>
+        </div>
+        <div class="col">
+            <div class="upper"></div>
+            <div class="middle-lower"></div>
+        </div>
+    </div>
+</body>
+</html>
